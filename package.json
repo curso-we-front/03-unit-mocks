@@ -1,0 +1,17 @@
+{
+  "name": "03-unit-mocks",
+  "version": "1.0.0",
+  "description": "Jest — setup, matchers y estructura de tests",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:verbose": "jest --verbose",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
